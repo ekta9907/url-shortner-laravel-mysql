@@ -5,6 +5,9 @@ use Illuminate\Http\Request;
 
 define('LARAVEL_START', microtime(true));
 
+
+//test
+
 /*
 |--------------------------------------------------------------------------
 | Check If The Application Is Under Maintenance
